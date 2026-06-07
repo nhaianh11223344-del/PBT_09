@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <h1>Product Catalog</h1>
+        <div class="actions">
+            <input id="searchInput" type="text" placeholder="Search products" />
+            <select id="sortSelect">
+                <option value="default">Sort by</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name A-Z</option>
+                <option value="rating-desc">Highest Rating</option>
+            </select>
+            <button id="darkToggle" type="button">Toggle Dark</button>
+            <div class="cart">
+                <span>Cart</span>
+                <span id="cartBadge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="categories" id="categoryBar"></nav>
+
+    <main>
+        <div id="productGrid" class="grid"></div>
+    </main>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button id="modalClose" class="modal-close" type="button">x</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

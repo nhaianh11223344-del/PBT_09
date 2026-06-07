@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+.layout {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+    padding: 16px;
+}
+
+.gallery {
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.gallery img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.controls button {
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+}
+
+.thumbs img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.thumbs img.active {
+    border-color: #2563eb;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.modal-content img {
+    max-width: 80vw;
+    max-height: 80vh;
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #ef4444;
+    border: none;
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.palette {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.palette.hidden {
+    display: none;
+}
+
+.palette-content {
+    width: 420px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.palette-content input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+#commandList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#commandList li {
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+#commandList li.active {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keyboard App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header">
+        <h1>Keyboard Gallery</h1>
+        <p>Use arrow keys, numbers, space, escape, and Ctrl+K.</p>
+    </header>
+
+    <main class="layout">
+        <section class="gallery" aria-label="Image gallery">
+            <img id="mainImage" alt="Gallery" />
+            <div class="controls">
+                <button id="prevBtn" aria-label="Previous image">Prev</button>
+                <button id="nextBtn" aria-label="Next image">Next</button>
+                <button id="openModal" aria-label="Open modal">Open</button>
+                <button id="toggleSlide" aria-label="Play slideshow">Play</button>
+            </div>
+        </section>
+
+        <section class="thumbs" aria-label="Thumbnails" id="thumbs"></section>
+    </main>
+
+    <div id="imageModal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close" aria-label="Close modal">x</button>
+            <img id="modalImage" alt="Large view" />
+        </div>
+    </div>
+
+    <div id="commandPalette" class="palette hidden" role="dialog" aria-modal="true">
+        <div class="palette-content">
+            <input id="commandInput" type="text" placeholder="Type a command" aria-label="Command input" />
+            <ul id="commandList"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

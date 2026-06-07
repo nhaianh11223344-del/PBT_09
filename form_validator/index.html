@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Register</h1>
+        <form id="registerForm">
+            <label>
+                Full name
+                <input id="nameInput" type="text" />
+                <small id="nameMsg"></small>
+            </label>
+
+            <label>
+                Email
+                <input id="emailInput" type="email" />
+                <small id="emailMsg"></small>
+            </label>
+
+            <label>
+                Password
+                <input id="passwordInput" type="password" />
+                <div class="strength">
+                    <div id="strengthBar"></div>
+                </div>
+                <small id="passwordMsg"></small>
+            </label>
+
+            <label>
+                Confirm password
+                <input id="confirmInput" type="password" />
+                <small id="confirmMsg"></small>
+            </label>
+
+            <label>
+                Phone
+                <input id="phoneInput" type="text" placeholder="0901-234-567" />
+                <small id="phoneMsg"></small>
+            </label>
+
+            <button id="submitBtn" type="submit" disabled>Submit</button>
+        </form>
+    </div>
+
+    <div id="successModal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <h2>Dang ky thanh cong</h2>
+            <pre id="summary"></pre>
+            <button id="closeModal" type="button">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
